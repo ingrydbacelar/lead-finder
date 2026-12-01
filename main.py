@@ -47,8 +47,8 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument(
         "--quantidade",
         type=int,
-        default=10,
-        help="Quantidade máxima de resultados a coletar (padrão: 10, máximo: 10).",
+        default=20,
+        help="Quantidade máxima de resultados a coletar (padrão: 10, máximo: 20).",
     )
     return parser.parse_args(argv)
 
