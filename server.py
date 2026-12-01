@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-GBP Lead Finder - Interface Web
+Lead Finder - Interface Web
 ================================
 
 Servidor HTTP local, usando apenas a biblioteca padrao do Python (nao
@@ -168,10 +168,10 @@ class Handler(BaseHTTPRequestHandler):
         cidade = str(dados.get("cidade", "")).strip()
         uf = str(dados.get("estado", "")).strip()
         try:
-            quantidade = int(dados.get("quantidade", 10))
+            quantidade = int(dados.get("quantidade", 20))
         except (TypeError, ValueError):
-            quantidade = 10
-        quantidade = max(1, min(10, quantidade))
+            quantidade = 20
+        quantidade = max(1, min(20, quantidade))
 
         if not categorias:
             self._send_json({"erro": "Adicione ao menos uma categoria."}, status=400)
